@@ -7,7 +7,7 @@
 
   <!-- Header Typing Animation -->
   <a href="https://github.com/aneekirfan">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=00D2FF&center=true&vCenter=true&multiline=true&width=750&height=100&lines=Hi+there%2C+I'm+Mohammad+Aneek+Khan+%F0%9F%91%8B;Cybersecurity+Researcher+%26+Digital+Forensics+Practitioner;AI%2FML+Engineer+%7C+Explainable+AI+(XAI)+Pioneer;B.Tech+CSE+%40+Central+University+of+Kashmir" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=00D2FF&center=true&vCenter=true&multiline=true&width=750&height=100&lines=Hi+there%2C+I'm+Mohammad+Aneek+Khan+%F0%9F%91%8B;Cybersecurity+Researcher+%26+Digital+Forensics+Practitioner;AI%2FML+Engineer+%7C+Explainable+AI+(XAI)+Pioneer;B.Tech+CSE+%40+Central+University+of+Kashmir" alt="Typing SVG" />
   </a>
 
   <p align="center">
